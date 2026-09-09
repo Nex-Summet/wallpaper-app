@@ -2,7 +2,7 @@ import React from 'react'
 
     const WallpaperCard = ({image}) =>{
   return (
-    <div className= "bg-zinc-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
+    <div className= "bg-yellow-200 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300">
       <img
       src={image.src.large}
       alt='wallpaper'
